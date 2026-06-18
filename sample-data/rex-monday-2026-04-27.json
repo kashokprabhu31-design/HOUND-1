@@ -1,0 +1,128 @@
+{
+  "_comment": "Sample data file for Rex on Monday April 27, 2026. Training day with structured high-intensity drills in the morning, followed by patrol shift. Moderate stress, recovers within day.",
+
+  "dog_profile": {
+    "id": "K9-001",
+    "name": "Rex",
+    "breed": "Belgian Malinois",
+    "gender": "male",
+    "age_years": 5,
+    "weight_lbs": 72,
+    "height_inches": 24,
+    "role": "patrol_apprehension",
+    "handler": "Officer Smith",
+    "agency": "Oxford PD",
+    "career_start_date": "2022-03-15",
+    "baseline_status": "learned_from_wear_data",
+    "personal_baselines": {
+      "resting_hr_bpm": 78,
+      "hrv_baseline_ms": 95,
+      "temp_baseline_f": 101.5,
+      "respiratory_rate_baseline": 22,
+      "typical_sleep_hours": 13.2,
+      "typical_sleep_efficiency_pct": 88
+    }
+  },
+
+  "report_date": "2026-04-27",
+  "report_window": {
+    "start": "2026-04-27T00:00:00",
+    "end": "2026-04-27T23:59:59"
+  },
+
+  "timeseries": [
+    { "timestamp": "2026-04-27T00:00:00", "hr_bpm": 64, "hrv_ms": 105, "temp_f": 101.2, "respiratory_rate": 17, "activity_level": "rest", "motion_intensity": 0.04 },
+    { "timestamp": "2026-04-27T02:00:00", "hr_bpm": 60, "hrv_ms": 110, "temp_f": 101.1, "respiratory_rate": 16, "activity_level": "rest", "motion_intensity": 0.02 },
+    { "timestamp": "2026-04-27T04:00:00", "hr_bpm": 62, "hrv_ms": 108, "temp_f": 101.1, "respiratory_rate": 17, "activity_level": "rest", "motion_intensity": 0.02 },
+    { "timestamp": "2026-04-27T06:00:00", "hr_bpm": 70, "hrv_ms": 100, "temp_f": 101.3, "respiratory_rate": 19, "activity_level": "rest", "motion_intensity": 0.08 },
+    { "timestamp": "2026-04-27T08:00:00", "hr_bpm": 88, "hrv_ms": 90, "temp_f": 101.5, "respiratory_rate": 24, "activity_level": "low", "motion_intensity": 0.30 },
+    { "timestamp": "2026-04-27T09:00:00", "hr_bpm": 105, "hrv_ms": 80, "temp_f": 101.7, "respiratory_rate": 28, "activity_level": "moderate", "motion_intensity": 0.45 },
+    { "timestamp": "2026-04-27T09:15:00", "hr_bpm": 145, "hrv_ms": 65, "temp_f": 102.0, "respiratory_rate": 38, "activity_level": "high", "motion_intensity": 0.70 },
+    { "timestamp": "2026-04-27T09:30:00", "hr_bpm": 168, "hrv_ms": 55, "temp_f": 102.3, "respiratory_rate": 48, "activity_level": "high", "motion_intensity": 0.85 },
+    { "timestamp": "2026-04-27T09:45:00", "hr_bpm": 172, "hrv_ms": 52, "temp_f": 102.4, "respiratory_rate": 52, "activity_level": "high", "motion_intensity": 0.85 },
+    { "timestamp": "2026-04-27T10:00:00", "hr_bpm": 155, "hrv_ms": 60, "temp_f": 102.3, "respiratory_rate": 45, "activity_level": "moderate", "motion_intensity": 0.55 },
+    { "timestamp": "2026-04-27T10:15:00", "hr_bpm": 125, "hrv_ms": 70, "temp_f": 102.0, "respiratory_rate": 35, "activity_level": "moderate", "motion_intensity": 0.40 },
+    { "timestamp": "2026-04-27T10:30:00", "hr_bpm": 100, "hrv_ms": 80, "temp_f": 101.8, "respiratory_rate": 28, "activity_level": "low", "motion_intensity": 0.25 },
+    { "timestamp": "2026-04-27T11:00:00", "hr_bpm": 88, "hrv_ms": 88, "temp_f": 101.6, "respiratory_rate": 24, "activity_level": "low", "motion_intensity": 0.20 },
+    { "timestamp": "2026-04-27T12:00:00", "hr_bpm": 82, "hrv_ms": 92, "temp_f": 101.5, "respiratory_rate": 22, "activity_level": "low", "motion_intensity": 0.18 },
+    { "timestamp": "2026-04-27T14:00:00", "hr_bpm": 95, "hrv_ms": 88, "temp_f": 101.6, "respiratory_rate": 25, "activity_level": "low", "motion_intensity": 0.25 },
+    { "timestamp": "2026-04-27T16:00:00", "hr_bpm": 100, "hrv_ms": 86, "temp_f": 101.6, "respiratory_rate": 26, "activity_level": "low", "motion_intensity": 0.28 },
+    { "timestamp": "2026-04-27T18:00:00", "hr_bpm": 95, "hrv_ms": 88, "temp_f": 101.5, "respiratory_rate": 25, "activity_level": "low", "motion_intensity": 0.22 },
+    { "timestamp": "2026-04-27T20:00:00", "hr_bpm": 80, "hrv_ms": 95, "temp_f": 101.4, "respiratory_rate": 22, "activity_level": "rest", "motion_intensity": 0.12 },
+    { "timestamp": "2026-04-27T22:00:00", "hr_bpm": 70, "hrv_ms": 100, "temp_f": 101.3, "respiratory_rate": 19, "activity_level": "rest", "motion_intensity": 0.06 },
+    { "timestamp": "2026-04-27T23:00:00", "hr_bpm": 65, "hrv_ms": 105, "temp_f": 101.2, "respiratory_rate": 18, "activity_level": "rest", "motion_intensity": 0.04 }
+  ],
+
+  "events": [
+    {
+      "event_id": "evt_001",
+      "type": "sleep",
+      "start": "2026-04-26T22:30:00",
+      "end": "2026-04-27T07:00:00",
+      "duration_minutes": 510,
+      "notes": "normal restorative sleep"
+    },
+    {
+      "event_id": "evt_002",
+      "type": "training_high_intensity",
+      "start": "2026-04-27T09:00:00",
+      "end": "2026-04-27T10:00:00",
+      "duration_minutes": 60,
+      "notes": "obstacle course and apprehension drill training session"
+    },
+    {
+      "event_id": "evt_003",
+      "type": "patrol",
+      "start": "2026-04-27T12:00:00",
+      "end": "2026-04-27T20:00:00",
+      "duration_minutes": 480,
+      "notes": "standard patrol shift, no activations"
+    }
+  ],
+
+  "daily_aggregates": {
+    "sleep": {
+      "total_sleep_hours": 12.8,
+      "sleep_efficiency_pct": 88,
+      "deep_sleep_hours": 3.0,
+      "rem_sleep_hours": 2.0,
+      "wake_events": 2,
+      "sleep_hrv_avg_ms": 100,
+      "_note": "normal sleep pattern"
+    },
+    "cardiovascular": {
+      "resting_hr_avg_bpm": 75,
+      "max_hr_bpm": 172,
+      "hrv_24h_avg_ms": 85,
+      "minutes_above_150_bpm": 18,
+      "minutes_above_180_bpm": 0
+    },
+    "temperature": {
+      "avg_temp_f": 101.6,
+      "max_temp_f": 102.4,
+      "temp_deviation_avg_f": 0.1,
+      "minutes_above_104_f": 0,
+      "minutes_above_103_f": 0
+    },
+    "activity": {
+      "total_active_minutes": 145,
+      "high_intensity_minutes": 30,
+      "moderate_intensity_minutes": 35,
+      "low_intensity_minutes": 80,
+      "rest_minutes": 1295
+    },
+    "respiration": {
+      "respiratory_rate_avg": 24,
+      "max_respiratory_rate": 52
+    }
+  },
+
+  "history_context": {
+    "last_7_days_readiness_avg": 83,
+    "last_7_days_high_intensity_events": 1,
+    "last_7_days_total_sleep_avg_hours": 13.1,
+    "consecutive_high_load_days": 1,
+    "days_since_previous_high_stress_deployment": 5,
+    "_note": "Training day adds first high-intensity event in the past week."
+  }
+}

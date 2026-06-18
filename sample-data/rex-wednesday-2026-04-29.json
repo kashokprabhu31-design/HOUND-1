@@ -1,0 +1,121 @@
+{
+  "_comment": "Sample data file for Rex on Wednesday April 29, 2026. Recovery day after Tuesday's foot pursuit. Light duty only, body still bouncing back. HRV slightly suppressed, resting HR slightly elevated.",
+
+  "dog_profile": {
+    "id": "K9-001",
+    "name": "Rex",
+    "breed": "Belgian Malinois",
+    "gender": "male",
+    "age_years": 5,
+    "weight_lbs": 72,
+    "height_inches": 24,
+    "role": "patrol_apprehension",
+    "handler": "Officer Smith",
+    "agency": "Oxford PD",
+    "career_start_date": "2022-03-15",
+    "baseline_status": "learned_from_wear_data",
+    "personal_baselines": {
+      "resting_hr_bpm": 78,
+      "hrv_baseline_ms": 95,
+      "temp_baseline_f": 101.5,
+      "respiratory_rate_baseline": 22,
+      "typical_sleep_hours": 13.2,
+      "typical_sleep_efficiency_pct": 88
+    }
+  },
+
+  "report_date": "2026-04-29",
+  "report_window": {
+    "start": "2026-04-29T00:00:00",
+    "end": "2026-04-29T23:59:59"
+  },
+
+  "timeseries": [
+    { "timestamp": "2026-04-29T00:00:00", "hr_bpm": 70, "hrv_ms": 95, "temp_f": 101.3, "respiratory_rate": 18, "activity_level": "rest", "motion_intensity": 0.04 },
+    { "timestamp": "2026-04-29T02:00:00", "hr_bpm": 65, "hrv_ms": 100, "temp_f": 101.2, "respiratory_rate": 17, "activity_level": "rest", "motion_intensity": 0.02 },
+    { "timestamp": "2026-04-29T04:00:00", "hr_bpm": 68, "hrv_ms": 98, "temp_f": 101.2, "respiratory_rate": 17, "activity_level": "rest", "motion_intensity": 0.02 },
+    { "timestamp": "2026-04-29T06:00:00", "hr_bpm": 72, "hrv_ms": 92, "temp_f": 101.3, "respiratory_rate": 19, "activity_level": "rest", "motion_intensity": 0.05 },
+    { "timestamp": "2026-04-29T08:00:00", "hr_bpm": 82, "hrv_ms": 86, "temp_f": 101.5, "respiratory_rate": 22, "activity_level": "low", "motion_intensity": 0.18 },
+    { "timestamp": "2026-04-29T10:00:00", "hr_bpm": 90, "hrv_ms": 82, "temp_f": 101.6, "respiratory_rate": 24, "activity_level": "low", "motion_intensity": 0.25 },
+    { "timestamp": "2026-04-29T12:00:00", "hr_bpm": 88, "hrv_ms": 84, "temp_f": 101.6, "respiratory_rate": 23, "activity_level": "low", "motion_intensity": 0.22 },
+    { "timestamp": "2026-04-29T14:00:00", "hr_bpm": 95, "hrv_ms": 80, "temp_f": 101.7, "respiratory_rate": 25, "activity_level": "low", "motion_intensity": 0.28 },
+    { "timestamp": "2026-04-29T16:00:00", "hr_bpm": 92, "hrv_ms": 82, "temp_f": 101.6, "respiratory_rate": 24, "activity_level": "low", "motion_intensity": 0.25 },
+    { "timestamp": "2026-04-29T18:00:00", "hr_bpm": 85, "hrv_ms": 86, "temp_f": 101.5, "respiratory_rate": 22, "activity_level": "low", "motion_intensity": 0.18 },
+    { "timestamp": "2026-04-29T20:00:00", "hr_bpm": 78, "hrv_ms": 90, "temp_f": 101.4, "respiratory_rate": 20, "activity_level": "rest", "motion_intensity": 0.10 },
+    { "timestamp": "2026-04-29T22:00:00", "hr_bpm": 70, "hrv_ms": 96, "temp_f": 101.3, "respiratory_rate": 18, "activity_level": "rest", "motion_intensity": 0.05 },
+    { "timestamp": "2026-04-29T23:00:00", "hr_bpm": 67, "hrv_ms": 99, "temp_f": 101.2, "respiratory_rate": 17, "activity_level": "rest", "motion_intensity": 0.04 }
+  ],
+
+  "events": [
+    {
+      "event_id": "evt_001",
+      "type": "sleep",
+      "start": "2026-04-28T21:30:00",
+      "end": "2026-04-29T07:30:00",
+      "duration_minutes": 600,
+      "notes": "extended recovery sleep after Tuesday deployment"
+    },
+    {
+      "event_id": "evt_002",
+      "type": "rest",
+      "start": "2026-04-29T07:30:00",
+      "end": "2026-04-29T13:00:00",
+      "duration_minutes": 330,
+      "notes": "light morning, no training, hydration and recovery focused"
+    },
+    {
+      "event_id": "evt_003",
+      "type": "patrol",
+      "start": "2026-04-29T13:00:00",
+      "end": "2026-04-29T20:00:00",
+      "duration_minutes": 420,
+      "notes": "light patrol shift, no activations, intentionally easy duty"
+    }
+  ],
+
+  "daily_aggregates": {
+    "sleep": {
+      "total_sleep_hours": 14.0,
+      "sleep_efficiency_pct": 90,
+      "deep_sleep_hours": 3.6,
+      "rem_sleep_hours": 2.3,
+      "wake_events": 2,
+      "sleep_hrv_avg_ms": 98,
+      "_note": "extended sleep, body actively recovering"
+    },
+    "cardiovascular": {
+      "resting_hr_avg_bpm": 83,
+      "max_hr_bpm": 95,
+      "hrv_24h_avg_ms": 86,
+      "minutes_above_150_bpm": 0,
+      "minutes_above_180_bpm": 0
+    },
+    "temperature": {
+      "avg_temp_f": 101.4,
+      "max_temp_f": 101.7,
+      "temp_deviation_avg_f": -0.1,
+      "minutes_above_104_f": 0,
+      "minutes_above_103_f": 0
+    },
+    "activity": {
+      "total_active_minutes": 75,
+      "high_intensity_minutes": 0,
+      "moderate_intensity_minutes": 0,
+      "low_intensity_minutes": 75,
+      "rest_minutes": 1365
+    },
+    "respiration": {
+      "respiratory_rate_avg": 21,
+      "max_respiratory_rate": 25
+    }
+  },
+
+  "history_context": {
+    "last_7_days_readiness_avg": 79,
+    "last_7_days_high_intensity_events": 3,
+    "last_7_days_total_sleep_avg_hours": 13.2,
+    "consecutive_high_load_days": 0,
+    "days_since_previous_high_stress_deployment": 1,
+    "_note": "Day after Tuesday foot pursuit. HRV still suppressed (86 vs 95 baseline), resting HR slightly elevated (83 vs 78). Body recovering."
+  }
+}
